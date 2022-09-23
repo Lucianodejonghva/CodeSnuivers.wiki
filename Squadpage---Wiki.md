@@ -3,6 +3,10 @@ In deze leertaak zijn we als groep aan de slag gegaan voor een pagina waarop all
 ## Analyse
 Voor we ook maar met iets begonnen, hadden we aan de hand van een team canvas een aantal doelen genoteerd.
 
+_Hieronder kun je onze Team canvas bekijken._
+
+![image](https://user-images.githubusercontent.com/112861060/191944719-120a0139-c5b7-4e56-a7df-8b82bec58f68.png)
+
 ## Ontwerpen
 Allereerst waren we begonnen met het maken van een aantal designs. Per persoon moest iedereen 8 concepten hebben om voor te stellen als idee binnen de groep. Ik kon helaas niet op de 8 ontwerpen komen, maar enkel op 3. Een qwerty toetsenbord en elke toets zou dan verbonden zijn aan een student. Een soort saaie inhoudsopgave met daarop linkjes naar een student. Last but not least, een pagina met daarop allemaal image & dropdownboxen waar informatie over een student in zou komen te staan. Na kort overleg binnen de groep, hadden we uiteindelijk gekozen voor mijn toetsenbord design, maar dan wel met een paar aanpassingen. Het zou namelijk een laptop worden zodat we op het scherm ook nog wat visueels kunnen laten zien. Later in de week kwam er ook nog bij dat de website responsive moest zijn, dus had ik een nieuwe schets gemaakt op papier.
 
